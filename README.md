@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Muhammad Abdur Rehman 👋
 
-<!--
-**Muhammad-Abdurrehman-7825/Muhammad-Abdurrehman-7825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering undergraduate documenting my learning journey—building core computer science and full-stack development skills today, with a long-term goal of becoming an MLOps Engineer.
 
-Here are some ideas to get you started:
+🌱 Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Web Development: Learning to build full-stack apps with MongoDB, Express, React, and Node.js (MERN)
+• Problem Solving: Practicing Data Structures & Algorithms in Java
+• Systems & Core CS: Exploring Linux, databases, networking, and object-oriented design
+• Future Direction: Studying foundational AI concepts as a stepping stone into ML engineering and operations
+
+🚀 How I'm Using GitHub
+
+I use this space to track my progress, push daily practice code, and build small projects as I learn. Feel free to follow along or connect!
+
+📫 Connect
+
+• Email: muhammadabdurrehman7825@gmail.com
